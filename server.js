@@ -7,6 +7,10 @@ app.get('/', (req, res) => {
   res.send({ msg: 'This message coming from the server!' });
 });
 
+app.get('/health-check', (req, res) => {
+  res.send({ status: 'OK', message: 'Server is healthy' });
+});
+
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
 })
